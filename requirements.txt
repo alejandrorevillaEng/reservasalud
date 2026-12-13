@@ -53,3 +53,4 @@ typing-inspection==0.4.5
     #   pydantic
 uvicorn==0.54.0
     # via -r requirements.in
+python-multipart==0.0.17
