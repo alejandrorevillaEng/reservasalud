@@ -54,4 +54,10 @@ Las cifras que pide la guía se copian aquí; el anexo de evidencias las referen
   13 pruebas unitarias pasadas con la lista de contenedores vacía. El script de
   medición se ajustó para usar `.venv/bin/pytest` cuando no existe `pytest` en
   `PATH`.
+- En la prueba de fuego E11a se añadieron temporalmente imports de `smtplib` y
+  SQLAlchemy al dominio. import-linter terminó con código 1 y detectó las
+  dependencias directas y transitivas desde aplicación. Tras retirar los imports,
+  E11b confirmó los 3 contratos cumplidos. Esto demuestra que una dependencia
+  prohibida en el dominio también puede romper el contrato de aplicación por
+  propagación transitiva.
 ## Sesión 4 (Partes I y J)

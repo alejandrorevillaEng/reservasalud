@@ -18,6 +18,8 @@ ejecutado, su salida y la fecha, sin secretos ni datos reales.
 | E10 | Contratos de arquitectura | [E10_20261213T153654Z.txt](E10_20261213T153654Z.txt) | `245e606` |  |
 | E10a | Medición de cinco ejecuciones de cada suite | [E10a_20261213T192715Z.txt](E10a_20261213T192715Z.txt) | pendiente |  |
 | E10b | Pruebas unitarias en verde con Docker parado | [E10b_20261213T192909Z.txt](E10b_20261213T192909Z.txt) | pendiente |  |
+| E11a | Prueba de fuego con contratos rotos | [E11a_20261213T200511Z.txt](E11a_20261213T200511Z.txt) | pendiente |  |
+| E11b | Tres contratos de arquitectura cumplidos | [E11b_20261213T200520Z.txt](E11b_20261213T200520Z.txt) | pendiente |  |
 | E11 | Quality gate local G0 | [E11_20261213T153654Z.txt](E11_20261213T153654Z.txt) | `245e606` |  |
 | E12 | Dependencia vulnerable retirada | [E12_20261213T153700Z.txt](E12_20261213T153700Z.txt) | `245e606` |  |
 | E13 | Verificador del laboratorio | [E13_20261213T153700Z.txt](E13_20261213T153700Z.txt) | `245e606` |  |
@@ -35,3 +37,5 @@ ejecutado, su salida y la fecha, sin secretos ni datos reales.
 | E10a | Medición: cinco ejecuciones de cada suite | [E10a_20261213T192656Z.txt](E10a_20261213T192656Z.txt) | `4cbf609` |  |
 | E10a | Medición: cinco ejecuciones de cada suite | [E10a_20261213T192715Z.txt](E10a_20261213T192715Z.txt) | `4cbf609` |  |
 | E10b | Pruebas unitarias en verde con Docker parado | [E10b_20261213T192909Z.txt](E10b_20261213T192909Z.txt) | `4cbf609` |  |
+| E11a | Prueba de fuego: contratos de arquitectura rotos | [E11a_20261213T200511Z.txt](E11a_20261213T200511Z.txt) | `3eac6d0` |  |
+| E11b | Tres contratos de arquitectura cumplidos | [E11b_20261213T200520Z.txt](E11b_20261213T200520Z.txt) | `3eac6d0` |  |
