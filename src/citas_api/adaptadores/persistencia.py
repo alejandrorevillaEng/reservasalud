@@ -7,10 +7,9 @@ from sqlalchemy import create_engine, text
 
 class RepositorioPostgres:
     def __init__(self):
-        url = os.environ.get(
-            "DATABASE_URL",
-            "postgresql+psycopg://reservasalud:reservasalud@localhost:15432/reservasalud",
-        )
+        url = os.environ.get("DATABASE_URL")
+        if not url:
+            raise RuntimeError("DATABASE_URL debe estar configurada")
         self.engine = create_engine(url)
         self.crear_tablas()
 
