@@ -44,4 +44,14 @@ Las cifras que pide la guía se copian aquí; el anexo de evidencias las referen
 
 ## Sesión 3 (Partes G y H)
 
+- Se ampliaron los dobles y las pruebas unitarias con disponibilidad agotada,
+  cancelación inexistente y pasada, límites de 24 horas y traducción de errores
+  de negocio a HTTP.
+- La medición E10a registró 26 pruebas de caracterización con media de 4,280 s
+  (164,6 ms/prueba) y 13 unitarias con media de 0,351 s (27,0 ms/prueba).
+  La suite unitaria es aproximadamente 6,1 veces más rápida por prueba.
+- Tras detener y eliminar los contenedores con `make parar`, E10b confirmó
+  13 pruebas unitarias pasadas con la lista de contenedores vacía. El script de
+  medición se ajustó para usar `.venv/bin/pytest` cuando no existe `pytest` en
+  `PATH`.
 ## Sesión 4 (Partes I y J)
