@@ -132,9 +132,9 @@ class RepositorioPostgres:
             filas = conn.execute(
                 text(
                     "SELECT id, profesional_id, especialidad, inicio, fin, estado"
-                    " FROM citas WHERE telefono = :telefono ORDER BY inicio"
+                    " FROM citas WHERE telefono = :t ORDER BY inicio"
                 ),
-                {"telefono": telefono},
+                {"t": telefono},
             ).all()
             resultado = []
             for fila in filas:

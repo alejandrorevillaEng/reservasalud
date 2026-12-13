@@ -1,0 +1,43 @@
+== EVIDENCIA E6 · alumno=E054 · repo=alejandrorevillaEng/reservasalud · rama=fix/inyeccion-historial · commit=eeb5244 · hora=2026-12-13T19:03:22Z
+== QUÉ DEMUESTRA: Suite de caracterización completa en verde
+== ORDEN: .venv/bin/pytest -m caracterizacion -v
+
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-9.2.0, pluggy-1.7.0 -- /mnt/c/Users/aleja/Documents/Lab2/reservasalud/.venv/bin/python3
+cachedir: .pytest_cache
+rootdir: /mnt/c/Users/aleja/Documents/Lab2/reservasalud
+configfile: pyproject.toml
+testpaths: tests
+plugins: anyio-4.16.0, platformdirs-4.14.10, cov-7.1.0
+collecting ... collected 31 items / 5 deselected / 26 selected
+
+tests/caracterizacion/test_ejemplo_reservar.py::test_reservar_dermatologia_asigna_primer_profesional_y_envia_sms PASSED [  3%]
+tests/caracterizacion/test_reglas_reservas.py::test_salud_devuelve_estado_ok PASSED [  7%]
+tests/caracterizacion/test_reglas_reservas.py::test_especialidades_devuelve_duraciones PASSED [ 11%]
+tests/caracterizacion/test_reglas_reservas.py::test_reservar_cardiologia_calcula_cuarenta_y_cinco_minutos PASSED [ 15%]
+tests/caracterizacion/test_reglas_reservas.py::test_reservar_rechaza_datos_fuera_de_la_particion[cambios0-Especialidad desconocida] PASSED [ 19%]
+tests/caracterizacion/test_reglas_reservas.py::test_reservar_rechaza_datos_fuera_de_la_particion[cambios1-Faltan datos del paciente] PASSED [ 23%]
+tests/caracterizacion/test_reglas_reservas.py::test_reservar_rechaza_datos_fuera_de_la_particion[cambios2-Tel\xe9fono no v\xe1lido] PASSED [ 26%]
+tests/caracterizacion/test_reglas_reservas.py::test_reservar_rechaza_datos_fuera_de_la_particion[cambios3-Tel\xe9fono no v\xe1lido] PASSED [ 30%]
+tests/caracterizacion/test_reglas_reservas.py::test_reservar_rechaza_datos_fuera_de_la_particion[cambios4-Fecha no v\xe1lida] PASSED [ 34%]
+tests/caracterizacion/test_reglas_reservas.py::test_reservar_rechaza_datos_fuera_de_la_particion[cambios5-Fecha no v\xe1lida] PASSED [ 38%]
+tests/caracterizacion/test_reglas_reservas.py::test_reservar_rechaza_una_fecha_pasada PASSED [ 42%]
+tests/caracterizacion/test_reglas_reservas.py::test_reservar_rechaza_el_fin_de_semana PASSED [ 46%]
+tests/caracterizacion/test_reglas_reservas.py::test_reservar_rechaza_inicio_que_no_es_cada_quince_minutos PASSED [ 50%]
+tests/caracterizacion/test_reglas_reservas.py::test_reservar_rechaza_horas_fuera_del_horario[7] PASSED [ 53%]
+tests/caracterizacion/test_reglas_reservas.py::test_reservar_rechaza_horas_fuera_del_horario[20] PASSED [ 57%]
+tests/caracterizacion/test_reglas_reservas.py::test_reservar_asigna_profesionales_libres_en_orden PASSED [ 61%]
+tests/caracterizacion/test_reglas_reservas.py::test_reservar_rechaza_cuando_no_quedan_profesionales_libres PASSED [ 65%]
+tests/caracterizacion/test_reglas_reservas.py::test_historial_normaliza_el_telefono_y_devuelve_la_cita PASSED [ 69%]
+tests/caracterizacion/test_reglas_reservas.py::test_cancelar_cita_existente_devuelve_sin_contenido PASSED [ 73%]
+tests/caracterizacion/test_reglas_reservas.py::test_cancelar_cita_inexistente_devuelve_no_encontrada PASSED [ 76%]
+tests/caracterizacion/test_reglas_reservas.py::test_cancelar_dos_veces_devuelve_conflicto PASSED [ 80%]
+tests/caracterizacion/test_reglas_reservas.py::test_cita_cancelada_libera_el_hueco PASSED [ 84%]
+tests/caracterizacion/test_reglas_reservas.py::test_paciente_sin_citas_devuelve_lista_vacia PASSED [ 88%]
+tests/caracterizacion/test_reglas_reservas.py::test_telefono_con_espacios_se_normaliza_en_el_sms PASSED [ 92%]
+tests/caracterizacion/test_reglas_reservas.py::test_dos_horas_distintas_reutilizan_el_primer_profesional_hoy PASSED [ 96%]
+tests/caracterizacion/test_seguridad.py::test_historial_no_es_vulnerable_a_inyeccion_sql PASSED [100%]
+
+======================= 26 passed, 5 deselected in 7.62s =======================
+
+== CÓDIGO DE SALIDA: 0
