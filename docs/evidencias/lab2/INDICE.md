@@ -16,6 +16,8 @@ ejecutado, su salida y la fecha, sin secretos ni datos reales.
 | E8 | Suite completa y cobertura | [E8_20261213T153632Z.txt](E8_20261213T153632Z.txt) | `245e606` |  |
 | E9 | Ruff sin errores | [E9_20261213T153653Z.txt](E9_20261213T153653Z.txt) | `245e606` |  |
 | E10 | Contratos de arquitectura | [E10_20261213T153654Z.txt](E10_20261213T153654Z.txt) | `245e606` |  |
+| E10a | Medición de cinco ejecuciones de cada suite | [E10a_20261213T192715Z.txt](E10a_20261213T192715Z.txt) | pendiente |  |
+| E10b | Pruebas unitarias en verde con Docker parado | [E10b_20261213T192909Z.txt](E10b_20261213T192909Z.txt) | pendiente |  |
 | E11 | Quality gate local G0 | [E11_20261213T153654Z.txt](E11_20261213T153654Z.txt) | `245e606` |  |
 | E12 | Dependencia vulnerable retirada | [E12_20261213T153700Z.txt](E12_20261213T153700Z.txt) | `245e606` |  |
 | E13 | Verificador del laboratorio | [E13_20261213T153700Z.txt](E13_20261213T153700Z.txt) | `245e606` |  |
@@ -30,3 +32,6 @@ ejecutado, su salida y la fecha, sin secretos ni datos reales.
 | E7b | Prueba de inyección SQL en verde tras la consulta parametrizada | [E7b_20261213T190313Z.txt](E7b_20261213T190313Z.txt) | `eeb5244` |  |
 | E6 | Suite de caracterización completa en verde | [E6_20261213T190322Z.txt](E6_20261213T190322Z.txt) | `eeb5244` |  |
 | E8 | Revisión estructural propia y auditoría de IA | [E8_revision-ia.md](E8_revision-ia.md) | pendiente |  |
+| E10a | Medición: cinco ejecuciones de cada suite | [E10a_20261213T192656Z.txt](E10a_20261213T192656Z.txt) | `4cbf609` |  |
+| E10a | Medición: cinco ejecuciones de cada suite | [E10a_20261213T192715Z.txt](E10a_20261213T192715Z.txt) | `4cbf609` |  |
+| E10b | Pruebas unitarias en verde con Docker parado | [E10b_20261213T192909Z.txt](E10b_20261213T192909Z.txt) | `4cbf609` |  |

@@ -109,7 +109,7 @@ Se completará en el Lab 5.
 
 La línea base registra número de pruebas de caracterización y unitarias, duración
 media de cada suite, cobertura, violaciones arquitectónicas y resultados de los
-gates. En Lab 2 se midieron 23 pruebas (18 de caracterización y 5 unitarias), 97 %
+gates. En Lab 2 se midieron 39 pruebas (26 de caracterización y 13 unitarias), 97 %
 de cobertura local, 2 contratos de import-linter cumplidos, 331 líneas Sonar,
 ratio de deuda 0 %, 0 vulnerabilidades, 0 hotspots y 0 % de duplicación.
 En Lab 5 se añadirán SLI, SLO y la evolución de estas métricas.

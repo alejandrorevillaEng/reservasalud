@@ -18,7 +18,7 @@ class RepositorioEnMemoria:
             cita["profesional"]
             for cita in self.citas
             if cita["especialidad"] == especialidad
-            and cita["inicio"] == inicio
+            and cita["inicio"] == inicio.isoformat()
             and cita["estado"] == "activa"
         }
         profesional = next((nombre for nombre in profesionales if nombre not in usados), None)

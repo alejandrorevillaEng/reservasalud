@@ -1,8 +1,9 @@
 #!/usr/bin/env bash
 # Las mismas órdenes del Paso G.8: cinco ejecuciones de cada suite y la media por prueba.
 # Uso: bash scripts/medir_suites.sh   (o, como evidencia: bash scripts/evidencia.sh E10a "…" bash scripts/medir_suites.sh)
-for i in 1 2 3 4 5; do pytest -q -p no:cacheprovider -m caracterizacion --junitxml=/tmp/car$i.xml | tail -1; done
-for i in 1 2 3 4 5; do pytest -q -p no:cacheprovider -m "not caracterizacion" --junitxml=/tmp/uni$i.xml | tail -1; done
+PYTEST="${PYTEST:-.venv/bin/pytest}"
+for i in 1 2 3 4 5; do "$PYTEST" -q -p no:cacheprovider -m caracterizacion --junitxml=/tmp/car$i.xml | tail -1; done
+for i in 1 2 3 4 5; do "$PYTEST" -q -p no:cacheprovider -m "not caracterizacion" --junitxml=/tmp/uni$i.xml | tail -1; done
 python3 -c "
 import xml.etree.ElementTree as ET
 for s in ('car', 'uni'):
