@@ -40,3 +40,4 @@ ejecutado, su salida y la fecha, sin secretos ni datos reales.
 | E11b | Tres contratos de arquitectura cumplidos | [E11b_20261213T200520Z.txt](E11b_20261213T200520Z.txt) | `3eac6d0` |  |
 | E12b | G0: import-linter bloquea un import prohibido | [E12b_20261213T202018Z.txt](E12b_20261213T202018Z.txt) | `0b2bb4c` |  |
 | E12a | G0: Gitleaks bloquea un secreto | [E12a_20261213T202053Z.txt](E12a_20261213T202053Z.txt) | `0b2bb4c` |  |
+| E13b | G1 y G2 en verde: cuatro checks superados | [E13b_20261213T202926Z.txt](E13b_20261213T202926Z.txt) | `46ed655` |  |
