@@ -61,3 +61,6 @@ Las cifras que pide la guía se copian aquí; el anexo de evidencias las referen
   prohibida en el dominio también puede romper el contrato de aplicación por
   propagación transitiva.
 ## Sesión 4 (Partes I y J)
+
+- Prueba de fuego de G3: PR inocuo para comprobar que la fusión sin aprobación
+  se rechaza.
