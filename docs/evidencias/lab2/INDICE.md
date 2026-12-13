@@ -30,4 +30,6 @@ Enlace del repositorio: <https://github.com/alejandrorevillaEng/reservasalud>
 | E14a | G1: Semgrep bloquea SQL construido con cadenas | [E14a_20261213T210825Z.txt](E14a_20261213T210825Z.txt) | `8be3d10` | [Ejecución 49162825670](https://github.com/alejandrorevillaEng/reservasalud/actions/runs/49162825670) |
 | E14b | G3: la fusión sin aprobación se rechaza | [E14b_20261213T211220Z.txt](E14b_20261213T211220Z.txt) | `ab1e855` | [PR #32](https://github.com/alejandrorevillaEng/reservasalud/pull/32) |
 | E14c | G3: estado del PR sin aprobación (REVIEW_REQUIRED) | [E14c_20261213T211224Z.txt](E14c_20261213T211224Z.txt) | `ab1e855` | [PR #32](https://github.com/alejandrorevillaEng/reservasalud/pull/32) |
-| E15 | Release v1.0.0 con notas y paquete de evidencias | pendiente de generar | — | pendiente |
+| E15 | Release v1.0.0 con notas y paquete de evidencias descargado y verificado | [E15_20261213T214626Z.txt](E15_20261213T214626Z.txt) | `6eb0848` | [Release v1.0.0](https://github.com/alejandrorevillaEng/reservasalud/releases/tag/v1.0.0) |
+| E15 | Release v1.0.0 con notas y paquete de evidencias adjunto | [E15_20261213T214515Z.txt](E15_20261213T214515Z.txt) | `6eb0848` |  |
+| E15 | Release v1.0.0 con notas y paquete de evidencias verificado | [E15_20261213T214626Z.txt](E15_20261213T214626Z.txt) | `6eb0848` |  |
