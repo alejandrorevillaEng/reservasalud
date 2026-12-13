@@ -1,8 +1,0 @@
-== EVIDENCIA E9 · alumno=E054 · repo=sin-remoto · rama=main · commit=245e606 · hora=2026-12-13T15:36:54Z
-== QUÉ DEMUESTRA: Ruff sin errores
-== ORDEN: bash -c .venv/bin/ruff check src tests && .venv/bin/ruff format --check src tests
-
-All checks passed!
-23 files already formatted
-
-== CÓDIGO DE SALIDA: 0

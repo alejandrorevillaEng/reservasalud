@@ -1,0 +1,15 @@
+== EVIDENCIA E13a · alumno=E054 · repo=alejandrorevillaEng/reservasalud · rama=test/fuego-trivy · commit=16db668 · hora=2026-12-13T21:30:42Z
+== QUÉ DEMUESTRA: G1 en rojo: Trivy bloquea la CVE de python-multipart
+== ORDEN: bash /mnt/c/Users/aleja/AppData/Local/Temp/opencode/e13a.sh
+
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-13T21:22:48.2504847Z Total: 4 (HIGH: 4, CRITICAL: 0)
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-13T21:22:48.2508277Z │ python-multipart │ CVE-2024-53981 │ HIGH     │ fixed  │ 0.0.17            │ 0.0.18        │ python-multipart: python-multipart has a DoS via deformation │
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-13T21:22:48.2511345Z │                  │ CVE-2026-24486 │          │        │                   │ 0.0.22        │ python-multipart: Python-Multipart: Arbitrary file write via │
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-13T21:22:48.2514534Z │                  │ CVE-2026-42561 │          │        │                   │ 0.0.27        │ python-multipart: python-multipart: Denial of Service via    │
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-13T21:22:48.2517687Z │                  │ CVE-2026-53539 │          │        │                   │ 0.0.30        │ python-multipart: Python-Multipart: Denial of Service via    │
+G1 · SCA (Trivy)	fail	11s	https://github.com/alejandrorevillaEng/reservasalud/actions/runs/49165613306/job/151244315681	
+G1 · Build, estilo, arquitectura y pruebas	pass	45s	https://github.com/alejandrorevillaEng/reservasalud/actions/runs/49165613306/job/151244316207	
+G1 · SAST (Semgrep)	pass	21s	https://github.com/alejandrorevillaEng/reservasalud/actions/runs/49165613306/job/151244315990	
+G2 · SonarQube Cloud (Sonar way)	pass	45s	https://github.com/alejandrorevillaEng/reservasalud/actions/runs/49165613306/job/151244593162	
+
+== CÓDIGO DE SALIDA: 1

@@ -1,6 +1,0 @@
-== EVIDENCIA E12 · alumno=E054 · repo=sin-remoto · rama=main · commit=245e606 · hora=2026-12-13T15:37:00Z
-== QUÉ DEMUESTRA: Dependencia vulnerable retirada
-== ORDEN: bash -c ! grep -n python-multipart==0.0.17 requirements.txt
-
-
-== CÓDIGO DE SALIDA: 0
