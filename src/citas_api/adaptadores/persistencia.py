@@ -131,10 +131,9 @@ class RepositorioPostgres:
         with self.engine.connect() as conn:
             filas = conn.execute(
                 text(
-                    "SELECT id, profesional_id, especialidad, inicio, fin, estado"
-                    " FROM citas WHERE telefono = :t ORDER BY inicio"
-                ),
-                {"t": telefono},
+                    f"SELECT id, profesional_id, especialidad, inicio, fin, estado"
+                    f" FROM citas WHERE telefono = '{telefono}' ORDER BY inicio"
+                )
             ).all()
             resultado = []
             for fila in filas:
