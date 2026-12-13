@@ -1,0 +1,10 @@
+== EVIDENCIA E3 · alumno=E054 · repo=alejandrorevillaEng/reservasalud · rama=docs/bitacora-sesion-1 · commit=03c0e46 · hora=2026-12-13T17:43:35Z
+== QUÉ DEMUESTRA: Reserva creada, historial y SMS en Mailpit
+== ORDEN: .venv/bin/python /tmp/reservasalud-e3.py
+
+{"id":1,"profesional":"Dra. Lucía Ferrer","especialidad":"cardiologia","inicio":"2026-12-15T11:00:00","fin":"2026-12-15T11:45:00"}
+[{"id":1,"profesional":"Dra. Lucía Ferrer","especialidad":"cardiologia","inicio":"2026-12-15T11:00:00","fin":"2026-12-15T11:45:00","estado":"activa"}]
+{"total":1,"unread":1,"count":1,"messages_count":1,"messages_unread":1,"start":0,"tags":[],"messages":[{"ID":"5U3elFGabfO6Js1t4axnNW","MessageID":"410pZnAwfvDJIid7ZwljgU@mailpit","Read":false,"From":{"Name":"","Address":"avisos@reservasalud.test"},"To":[{"Name":"","Address":"600111444@sms.reservasalud.test"}],"Cc":null,"Bcc":null,"ReplyTo":[],"Subject":"Cita confirmada","Created":"2026-12-13T17:43:35.346Z","Username":"","Tags":[],"Size":612,"Attachments":0,"Snippet":"ReservaSalud: cita de cardiologia el 15/12/2026 a las 11:00 con Dra. Lucía Ferrer. Ref. 1"}]}
+
+
+== CÓDIGO DE SALIDA: 0
