@@ -1,0 +1,6 @@
+== EVIDENCIA E2b · alumno=E054 · repo=alejandrorevillaEng/reservasalud · rama=main · commit=c0b35ba · hora=2026-12-13T17:38:48Z
+== QUÉ DEMUESTRA: Ruleset activo en el repositorio
+== ORDEN: gh api repos/alejandrorevillaEng/reservasalud/rulesets
+
+[{"id":29421784,"name":"main portegida","target":"branch","source_type":"Repository","source":"alejandrorevillaEng/reservasalud","enforcement":"active","node_id":"RRS_lACqUmVwb3NpdG9yec5ZH4HjzgHA8Ng","_links":{"self":{"href":"https://api.github.com/repos/alejandrorevillaEng/reservasalud/rulesets/29421784"},"html":{"href":"https://github.com/alejandrorevillaEng/reservasalud/rules/29421784"}},"created_at":"2026-12-13T18:36:43.943+01:00","updated_at":"2026-12-13T18:36:43.974+01:00"}]
+== CÓDIGO DE SALIDA: 0

@@ -22,3 +22,4 @@ ejecutado, su salida y la fecha, sin secretos ni datos reales.
 | E14 | Comprobación de espacios y formato Git | [E14_20261213T153702Z.txt](E14_20261213T153702Z.txt) | `245e606` |  |
 | E15 | Declaración de IA y configuración de estudiante | [E15_20261213T153703Z.txt](E15_20261213T153703Z.txt) | `245e606` |  |
 | E13 | Verificador final del laboratorio | [E13_20261213T153725Z.txt](E13_20261213T153725Z.txt) | `245e606` |  |
+| E2b | Ruleset activo en el repositorio | [E2b_20261213T173848Z.txt](E2b_20261213T173848Z.txt) | `c0b35ba` |  |
