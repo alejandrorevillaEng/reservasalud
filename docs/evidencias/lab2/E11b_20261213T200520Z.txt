@@ -1,0 +1,29 @@
+== EVIDENCIA E11b · alumno=E054 · repo=alejandrorevillaEng/reservasalud · rama=build/import-linter · commit=3eac6d0 · hora=2026-12-13T20:05:20Z
+== QUÉ DEMUESTRA: Tres contratos de arquitectura cumplidos
+== ORDEN: .venv/bin/lint-imports
+
+
+╔══╗─────────▶╔╗ ╔╗      ╔╗◀───┐
+╚╣╠╝◀─────┐  ╔╝╚╗║║────▶╔╝╚╗   │
+ ║║   ╔══╦══╦╩╗╔╝║║  ╔╦═╩╗╔╝╔═╦══╗
+ ║║╔══╣╔╗║╔╗║╔╣║ ║║ ╔╬╣╔╗║║ ║│║╔═╝
+╔╣╠╣║║║╚╝║╚╝║║║╚╗║╚═╝║║║║║╚╗║═╣║
+╚══╩╩╩╣╔═╩══╩╝╚═╝╚═══╩╩╝╚╩═╩╩═╩╝
+  └──▶║║                    ▲ 
+      ╚╝────────────────────┘
+
+
+---------
+Contracts
+---------
+
+Analyzed 23 files, 27 dependencies.
+-----------------------------------
+
+Capas de la API KEPT
+Dominio aislado de infraestructura KEPT
+Aplicación solo habla con puertos KEPT
+
+Contracts: 3 kept, 0 broken.
+
+== CÓDIGO DE SALIDA: 0

@@ -1,0 +1,63 @@
+== EVIDENCIA E11a · alumno=E054 · repo=alejandrorevillaEng/reservasalud · rama=build/import-linter · commit=3eac6d0 · hora=2026-12-13T20:05:11Z
+== QUÉ DEMUESTRA: Prueba de fuego: contratos de arquitectura rotos
+== ORDEN: .venv/bin/lint-imports
+
+
+╔══╗─────────▶╔╗ ╔╗      ╔╗◀───┐
+╚╣╠╝◀─────┐  ╔╝╚╗║║────▶╔╝╚╗   │
+ ║║   ╔══╦══╦╩╗╔╝║║  ╔╦═╩╗╔╝╔═╦══╗
+ ║║╔══╣╔╗║╔╗║╔╣║ ║║ ╔╬╣╔╗║║ ║│║╔═╝
+╔╣╠╣║║║╚╝║╚╝║║║╚╗║╚═╝║║║║║╚╗║═╣║
+╚══╩╩╩╣╔═╩══╩╝╚═╝╚═══╩╩╝╚╩═╩╩═╩╝
+  └──▶║║                    ▲ 
+      ╚╝────────────────────┘
+
+
+---------
+Contracts
+---------
+
+Analyzed 23 files, 29 dependencies.
+-----------------------------------
+
+Capas de la API KEPT
+Dominio aislado de infraestructura BROKEN
+Aplicación solo habla con puertos BROKEN
+
+Contracts: 1 kept, 2 broken.
+
+
+----------------
+Broken contracts
+----------------
+
+Dominio aislado de infraestructura
+----------------------------------
+
+citas_api.dominio is not allowed to import smtplib:
+
+-   citas_api.dominio.reglas -> smtplib (l.3)
+
+
+citas_api.dominio is not allowed to import sqlalchemy:
+
+-   citas_api.dominio.reglas -> sqlalchemy (l.4)
+
+
+Aplicación solo habla con puertos
+---------------------------------
+
+citas_api.aplicacion is not allowed to import smtplib:
+
+-   citas_api.aplicacion.servicio -> citas_api.dominio.reglas (l.6)
+    citas_api.dominio.reglas -> smtplib (l.3)
+
+
+citas_api.aplicacion is not allowed to import sqlalchemy:
+
+-   citas_api.aplicacion.servicio -> citas_api.dominio.reglas (l.6)
+    citas_api.dominio.reglas -> sqlalchemy (l.4)
+
+
+
+== CÓDIGO DE SALIDA: 1
