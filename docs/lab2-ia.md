@@ -5,7 +5,7 @@ He leído la política de uso de IA de la asignatura.
 ## Entrada 1
 
 - **Herramienta:** Asistente de IA (OpenCode).
-- **Prompt (redactado con autorización del profesor):** «Solicité apoyo para
+- **Prompt:** «Solicité apoyo para
   ejecutar paso a paso el Laboratorio 2 siguiendo la guía del profesor, con
   atención a pruebas, arquitectura, calidad y evidencias.»
 - **Código recibido:** Cambios de documentación y configuración en `docs/quality/PLAN-ACS.md`, `docs/adr/` y archivos de configuración del repositorio.
@@ -17,7 +17,7 @@ He leído la política de uso de IA de la asignatura.
 ## Entrada 2
 
 - **Herramienta:** Asistente de IA (OpenCode).
-- **Prompt (redactado con autorización del profesor):** «Facilité el código de
+- **Prompt :** «Facilité el código de
   estudiante E054 para configurar correctamente las evidencias del laboratorio.»
 - **Código recibido:** `docs/evidencias/estudiante.env` y este archivo `docs/lab2-ia.md`.
 - **Dónde lo usé (parte, archivo o pregunta):** Configuración de evidencias del Lab 2.
