@@ -29,3 +29,4 @@ ejecutado, su salida y la fecha, sin secretos ni datos reales.
 | E7a | Prueba de inyección SQL en rojo antes de corregir | [E7a_20261213T190250Z.txt](E7a_20261213T190250Z.txt) | `eeb5244` |  |
 | E7b | Prueba de inyección SQL en verde tras la consulta parametrizada | [E7b_20261213T190313Z.txt](E7b_20261213T190313Z.txt) | `eeb5244` |  |
 | E6 | Suite de caracterización completa en verde | [E6_20261213T190322Z.txt](E6_20261213T190322Z.txt) | `eeb5244` |  |
+| E8 | Revisión estructural propia y auditoría de IA | [E8_revision-ia.md](E8_revision-ia.md) | pendiente |  |
