@@ -3,6 +3,7 @@
 | Versión | Fecha | Autor | Cambios |
 |---|---|---|---|
 | 0.1 | 2026-12-13 | Equipo ReservaSalud | Línea base del Lab 2: alcance, pruebas, arquitectura y gates iniciales |
+| 1.0.0 | 2026-12-13 | Equipo ReservaSalud | Cierre del Lab 2: G0–G3 implantados, evidencias y métricas de la versión |
 
 ## 1. Propósito, alcance y contexto · Lab 2
 
@@ -76,12 +77,12 @@ frontera a fechas, horarios, teléfonos, especialidades y cancelaciones.
 
 ## 7. Quality Gates · Lab 2 (G0–G3), Lab 3 (G5), Lab 4 (G4), Lab 5 (G6)
 
-| Gate | Criterio | Umbral | Acción | Responsable | Evidencia |
-|---|---|---|---|---|---|
-| G0 | pre-commit sin errores | 0 hooks fallidos | Hard | Autor | E11b; check local |
-| G1 | build, Ruff, import-linter, pruebas, SAST y SCA verdes | 4 checks verdes | Hard | Autor y CI | Checks G1; E13b |
-| G2 | Quality Gate de Sonar en verde | Sonar way aprobado | Hard | CI y revisor | Check G2; E13b |
-| G3 | revisión de un CODEOWNER distinto del autor | 1 aprobación | Hard | Revisor | PR aprobado; E14c |
+| Gate | Criterio | Umbral | Acción | Responsable | Evidencia | Estado |
+|---|---|---|---|---|---|---|
+| G0 | pre-commit sin errores | 0 hooks fallidos | Hard | Autor | E12a (Gitleaks) y E12b (import-linter) | Implantado |
+| G1 | build, Ruff, import-linter, pruebas, SAST y SCA verdes | 4 checks verdes | Hard | Autor y CI | E13a (Trivy en rojo) y E13b (cuatro checks en verde) | Implantado |
+| G2 | Quality Gate de Sonar en verde | Sonar way aprobado | Hard | CI y revisor | Check «G2 · SonarQube Cloud (Sonar way)»; E13b | Implantado |
+| G3 | revisión de un CODEOWNER distinto del autor | 1 aprobación | Hard | Revisor | E14b y E14c; `.github/CODEOWNERS` | Implantado |
 
 El autor es responsable de ejecutar G0 y corregir fallos; el revisor valida G1–G3.
 Una excepción requiere un issue de break-glass, responsable y fecha de revisión.
@@ -113,6 +114,16 @@ gates. En Lab 2 se midieron 39 pruebas (26 de caracterización y 13 unitarias), 
 de cobertura local, 2 contratos de import-linter cumplidos, 331 líneas Sonar,
 ratio de deuda 0 %, 0 vulnerabilidades, 0 hotspots y 0 % de duplicación.
 En Lab 5 se añadirán SLI, SLO y la evolución de estas métricas.
+
+| Métrica · versión 1.0.0 | Valor medido | Instrumento |
+|---|---|---|
+| V(G) máxima por función | 9 (`validar_y_calcular_fin`) | Ruff C901 |
+| Pruebas automatizadas | 39 (26 caracterización + 13 unitarias) | pytest |
+| Cobertura | 97 % local · 98,7 % Sonar | pytest-cov y SonarQube Cloud |
+| Contratos de arquitectura | 3 de 3 cumplidos | import-linter |
+| Vulnerabilidades | 0 | SonarQube Cloud y Trivy |
+| Ratio de deuda técnica | 0,0 % | SonarQube Cloud |
+| Duplicación | 0,0 % | SonarQube Cloud |
 
 ## 13. Riesgos · Lab 2
 

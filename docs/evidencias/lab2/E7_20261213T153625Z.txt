@@ -1,8 +1,0 @@
-== EVIDENCIA E7 · alumno=E054 · repo=sin-remoto · rama=main · commit=245e606 · hora=2026-12-13T15:36:25Z
-== QUÉ DEMUESTRA: Pruebas unitarias en verde
-== ORDEN: .venv/bin/pytest -q -m not caracterizacion
-
-.....                                                                    [100%]
-5 passed, 18 deselected in 1.75s
-
-== CÓDIGO DE SALIDA: 0

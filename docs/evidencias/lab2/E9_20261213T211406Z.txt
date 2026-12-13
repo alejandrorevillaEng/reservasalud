@@ -1,0 +1,16 @@
+== EVIDENCIA E9 · alumno=E054 · repo=alejandrorevillaEng/reservasalud · rama=main · commit=dd0a36a · hora=2026-12-13T21:14:06Z
+== QUÉ DEMUESTRA: Refactorización por pasos y caracterización en verde sin el servicio heredado
+== ORDEN: bash /mnt/c/Users/aleja/AppData/Local/Temp/opencode/e9.sh
+
+== Commits de la refactorización (lab2-inicio..HEAD) ==
+4d98bde feat: completar laboratorio 2 (#2)
+2a01e48 fix(seguridad): parametrizar historial de pacientes (#19)
+
+== Servicio heredado ==
+ls: cannot access 'src/citas_api/servicio_citas.py': No such file or directory
+
+== Caracterización sin el servicio heredado ==
+..........................                                               [100%]
+26 passed, 13 deselected in 9.70s
+
+== CÓDIGO DE SALIDA: 0

@@ -7,5 +7,5 @@ from citas_api.adaptadores.smtp import NotificadorSMTP
 from citas_api.api.rutas import crear_router
 from citas_api.aplicacion.servicio import ServicioDeCitas
 
-app = FastAPI(title="ReservaSalud · citas-api", version="0.9.0")
+app = FastAPI(title="ReservaSalud · citas-api", version="1.0.0")
 app.include_router(crear_router(ServicioDeCitas(RepositorioPostgres(), NotificadorSMTP())))
