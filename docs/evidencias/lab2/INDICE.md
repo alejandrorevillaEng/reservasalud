@@ -24,3 +24,5 @@ ejecutado, su salida y la fecha, sin secretos ni datos reales.
 | E13 | Verificador final del laboratorio | [E13_20261213T153725Z.txt](E13_20261213T153725Z.txt) | `245e606` |  |
 | E2b | Ruleset activo en el repositorio | [E2b_20261213T173848Z.txt](E2b_20261213T173848Z.txt) | `c0b35ba` |  |
 | E3 | Reserva creada, historial y SMS en Mailpit | [E3_20261213T174334Z.txt](E3_20261213T174334Z.txt) | `03c0e46` |  |
+| E4 | Línea base de SonarQube Cloud en main | [E4_20261213T175125Z.txt](E4_20261213T175125Z.txt) | `1f99644` |  |
+| E5 | Hotspots y bus factor del historial; V(G) con Ruff | [E5_20261213T175126Z.txt](E5_20261213T175126Z.txt) | `1f99644` |  |

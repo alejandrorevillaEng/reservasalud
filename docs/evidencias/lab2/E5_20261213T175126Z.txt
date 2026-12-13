@@ -1,0 +1,28 @@
+== EVIDENCIA E5 · alumno=E054 · repo=alejandrorevillaEng/reservasalud · rama=docs/diagnostico-sesion-1 · commit=1f99644 · hora=2026-12-13T17:51:26Z
+== QUÉ DEMUESTRA: Hotspots y bus factor del historial; V(G) con Ruff
+== ORDEN: bash /tmp/reservasalud-e5.sh
+
+     11 src/citas_api/servicio_citas.py
+      4 src/citas_api/main.py
+      3 requirements.txt
+      3 requirements.in
+      3 docs/lab2-bitacora.md
+      3 docs/evidencias/lab2/INDICE.md
+      2 src/citas_api/dominio/agenda.py
+      2 src/citas_api/dominio/__init__.py
+     8	Marta Ruiz
+     2	Óscar Lema
+     1	Alejandro Revilla Blanco
+src/citas_api/adaptadores/persistencia.py:9:9: C901 `__init__` is too complex (2 > 1)
+src/citas_api/adaptadores/persistencia.py:16:9: C901 `crear_tablas` is too complex (3 > 1)
+src/citas_api/adaptadores/persistencia.py:55:9: C901 `reservar` is too complex (4 > 1)
+src/citas_api/adaptadores/persistencia.py:103:9: C901 `obtener` is too complex (3 > 1)
+src/citas_api/adaptadores/persistencia.py:130:9: C901 `historial` is too complex (2 > 1)
+src/citas_api/api/rutas.py:17:5: C901 `crear_router` is too complex (8 > 1)
+src/citas_api/api/rutas.py:31:9: C901 `reservar` is too complex (2 > 1)
+src/citas_api/api/rutas.py:39:9: C901 `cancelar` is too complex (2 > 1)
+src/citas_api/aplicacion/servicio.py:28:9: C901 `cancelar` is too complex (3 > 1)
+src/citas_api/dominio/reglas.py:10:5: C901 `validar_y_calcular_fin` is too complex (9 > 1)
+Found 10 errors.
+
+== CÓDIGO DE SALIDA: 0

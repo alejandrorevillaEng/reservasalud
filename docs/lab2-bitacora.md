@@ -27,6 +27,18 @@ Las cifras que pide la guía se copian aquí; el anexo de evidencias las referen
 - El mapa del flujo heredado tiene tres dependencias externas principales desde
   el servicio: PostgreSQL, SMTP/Mailpit y el reloj del sistema. La separación por
   puertos permite sustituir las dos primeras y controlar el tiempo en pruebas.
+- Parte C, línea base disponible en SonarQube Cloud para `main`: 331 líneas,
+  maintainability A, deuda técnica 0 minutos, ratio 0 %, 0 vulnerabilidades,
+  0 hotspots y 0 % de duplicación.
+- El historial del servicio heredado registra 11 cambios: 8 de Marta Ruiz, 2 de
+  Óscar Lema y 1 de Alejandro Revilla Blanco. Ruff C901 sobre la versión inicial
+  informó V(G) 13 para `reservar`, 5 para `cancelar`, 3 para `crear_tablas` y 2
+  para `historial`: suma 23; el hotspot aproximado es 11 × 23 = 253.
+  `main.py` registró 4 cambios y una suma V(G) aproximada de 5: 4 × 5 = 20.
+- La consulta de historial de la versión heredada concatenaba el teléfono en SQL,
+  una vulnerabilidad de confidencialidad de severidad alta con plazo de corrección
+  de 7 días. La implementación actual usa parámetros enlazados; la prueba de
+  regresión se conservará en la Parte E.
 
 ## Sesión 2 (Partes D a F)
 
