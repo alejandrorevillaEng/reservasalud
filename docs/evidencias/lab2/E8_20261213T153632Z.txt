@@ -1,0 +1,43 @@
+== EVIDENCIA E8 · alumno=E054 · repo=sin-remoto · rama=main · commit=245e606 · hora=2026-12-13T15:36:32Z
+== QUÉ DEMUESTRA: Suite completa y cobertura
+== ORDEN: make pruebas
+
+.venv/bin/pytest --cov=src --cov-report=term-missing --cov-report=xml
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-9.2.0, pluggy-1.7.0
+rootdir: /mnt/c/Users/aleja/Documents/Lab2/reservasalud
+configfile: pyproject.toml
+testpaths: tests
+plugins: anyio-4.16.0, platformdirs-4.14.10, cov-7.1.0
+collected 23 items
+
+tests/caracterizacion/test_ejemplo_reservar.py .                         [  4%]
+tests/caracterizacion/test_reglas_reservas.py .................          [ 78%]
+tests/unit/test_agenda.py ...                                            [ 91%]
+tests/unit/test_servicio.py ..                                           [100%]
+
+================================ tests coverage ================================
+_______________ coverage: platform linux, python 3.12.3-final-0 ________________
+
+Name                                        Stmts   Miss  Cover   Missing
+-------------------------------------------------------------------------
+src/citas_api/__init__.py                       0      0   100%
+src/citas_api/adaptadores/__init__.py           0      0   100%
+src/citas_api/adaptadores/persistencia.py      49      3    94%   47-48, 115
+src/citas_api/adaptadores/smtp.py              21      0   100%
+src/citas_api/api/__init__.py                   0      0   100%
+src/citas_api/api/rutas.py                     37      0   100%
+src/citas_api/aplicacion/__init__.py            0      0   100%
+src/citas_api/aplicacion/puertos.py             4      0   100%
+src/citas_api/aplicacion/servicio.py           25      2    92%   32, 34
+src/citas_api/dominio/__init__.py               2      0   100%
+src/citas_api/dominio/agenda.py                 9      0   100%
+src/citas_api/dominio/errores.py                5      0   100%
+src/citas_api/dominio/reglas.py                26      0   100%
+src/citas_api/main.py                           7      0   100%
+-------------------------------------------------------------------------
+TOTAL                                         185      5    97%
+Coverage XML written to file coverage.xml
+============================= 23 passed in 14.05s ==============================
+
+== CÓDIGO DE SALIDA: 0

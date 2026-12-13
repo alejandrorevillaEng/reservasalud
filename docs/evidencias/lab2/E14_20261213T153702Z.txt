@@ -1,0 +1,6 @@
+== EVIDENCIA E14 · alumno=E054 · repo=sin-remoto · rama=main · commit=245e606 · hora=2026-12-13T15:37:02Z
+== QUÉ DEMUESTRA: Comprobación de espacios y formato Git
+== ORDEN: git diff --check
+
+
+== CÓDIGO DE SALIDA: 0

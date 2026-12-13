@@ -1,0 +1,8 @@
+== EVIDENCIA E6 · alumno=E054 · repo=sin-remoto · rama=main · commit=245e606 · hora=2026-12-13T15:36:16Z
+== QUÉ DEMUESTRA: Pruebas de caracterización en verde
+== ORDEN: .venv/bin/pytest -q -m caracterizacion
+
+..................                                                       [100%]
+18 passed, 5 deselected in 6.77s
+
+== CÓDIGO DE SALIDA: 0

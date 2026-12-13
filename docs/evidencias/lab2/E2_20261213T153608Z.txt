@@ -1,0 +1,32 @@
+== EVIDENCIA E2 · alumno=E054 · repo=sin-remoto · rama=main · commit=245e606 · hora=2026-12-13T15:36:08Z
+== QUÉ DEMUESTRA: Repositorio y estado de trabajo
+== ORDEN: git status --short
+
+ M docs/lab2-bitacora.md
+ M docs/quality/PLAN-ACS.md
+ M pyproject.toml
+ M requirements.in
+ M requirements.txt
+ M src/citas_api/dominio/__init__.py
+ M src/citas_api/dominio/agenda.py
+ M src/citas_api/main.py
+ D src/citas_api/servicio_citas.py
+?? .github/
+?? .pre-commit-config.yaml
+?? .semgrep/
+?? docs/adr/0001-pruebas-de-caracterizacion.md
+?? docs/adr/0002-arquitectura-por-capas.md
+?? docs/adr/0003-gates-de-calidad.md
+?? docs/evidencias/estudiante.env
+?? docs/evidencias/lab2/
+?? docs/lab2-ia.md
+?? sonar-project.properties
+?? src/citas_api/adaptadores/
+?? src/citas_api/api/
+?? src/citas_api/aplicacion/
+?? src/citas_api/dominio/errores.py
+?? src/citas_api/dominio/reglas.py
+?? tests/caracterizacion/test_reglas_reservas.py
+?? tests/unit/
+
+== CÓDIGO DE SALIDA: 0

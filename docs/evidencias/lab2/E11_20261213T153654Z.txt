@@ -1,0 +1,16 @@
+== EVIDENCIA E11 · alumno=E054 · repo=sin-remoto · rama=main · commit=245e606 · hora=2026-12-13T15:36:54Z
+== QUÉ DEMUESTRA: Quality gate local G0
+== ORDEN: env PATH=/mnt/c/Users/aleja/Documents/Lab2/reservasalud/.venv/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin .venv/bin/pre-commit run --all-files
+
+trim trailing whitespace.................................................Passed
+fix end of files.........................................................Passed
+check yaml...............................................................Passed
+check toml...............................................................Passed
+check for merge conflicts................................................Passed
+check for added large files..............................................Passed
+ruff check...............................................................Passed
+ruff format..............................................................Passed
+Detect hardcoded secrets.................................................Passed
+Contratos de arquitectura (import-linter)................................Passed
+
+== CÓDIGO DE SALIDA: 0
