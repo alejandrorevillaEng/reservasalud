@@ -11,16 +11,22 @@ de pacientes. El alcance de este plan es el servicio `citas-api`, sus pruebas,
 dependencias, documentación y automatización de calidad.
 
 Las características críticas son adecuación funcional, fiabilidad, seguridad,
-mantenibilidad y compatibilidad. Los datos utilizados en desarrollo y pruebas son
-ficticios.
+mantenibilidad y compatibilidad. La línea base disponible en SonarQube para `main`
+es de 331 líneas, mantenibilidad A, deuda técnica 0 minutos, ratio de deuda 0 %,
+0 vulnerabilidades, 0 hotspots y 0 % de duplicación. El diagnóstico estructural
+también identificó 11 cambios históricos en el servicio heredado y una suma de
+complejidad V(G) de 23 en sus funciones. Los datos utilizados en desarrollo y
+pruebas son ficticios.
 
-| ID | Requisito | Indicador y objetivo |
+| ID | ISO/IEC 25010:2023 | Requisito | Indicador y objetivo |
 |---|---|---|
-| RC-1 | Conservar el comportamiento durante la refactorización | 100 % de las pruebas de caracterización en verde |
-| RC-2 | Evitar dependencias entre capas prohibidas | 0 violaciones de import-linter |
-| RC-3 | Mantener un estándar automático consistente | Ruff sin errores y pre-commit en verde |
-| RC-4 | Bloquear vulnerabilidades graves | 0 vulnerabilidades HIGH/CRITICAL corregibles |
-| RC-5 | Hacer los cambios revisables | Cada PR con issue, revisión, gates y evidencia |
+| RC-1 | Adecuación funcional · completitud | Conservar el comportamiento durante la refactorización | 100 % de las pruebas de caracterización en verde |
+| RC-2 | Mantenibilidad · modularidad | Evitar dependencias entre capas prohibidas | 0 violaciones de import-linter |
+| RC-3 | Mantenibilidad · analizabilidad | Mantener un estándar automático consistente | Ruff sin errores y pre-commit en verde |
+| RC-4 | Seguridad · confidencialidad | Bloquear vulnerabilidades graves | 0 vulnerabilidades HIGH/CRITICAL corregibles |
+| RC-5 | Mantenibilidad · modificabilidad | Hacer los cambios revisables | Cada PR con issue, revisión, gates y evidencia |
+| RC-6 | Mantenibilidad · testabilidad | Ejecutar las pruebas unitarias sin infraestructura real | 100 % de la suite unitaria pasa con Docker detenido |
+| RC-7 | Fiabilidad · disponibilidad | Definir el objetivo de disponibilidad de reservar cita | SLO y presupuesto de error definidos en el Lab 5 |
 
 ## 2. Marco normativo · Lab 2
 
@@ -70,12 +76,12 @@ frontera a fechas, horarios, teléfonos, especialidades y cancelaciones.
 
 ## 7. Quality Gates · Lab 2 (G0–G3), Lab 3 (G5), Lab 4 (G4), Lab 5 (G6)
 
-| Gate | Criterio | Acción | Evidencia |
-|---|---|---|---|
-| G0 | pre-commit sin errores | Hard | Salida del comando |
-| G1 | build, Ruff, import-linter, pruebas, SAST y SCA verdes | Hard | CI y artefactos |
-| G2 | Quality Gate de Sonar en verde | Hard | Informe de Sonar |
-| G3 | revisión de un CODEOWNER distinto del autor | Hard | PR aprobado |
+| Gate | Criterio | Umbral | Acción | Responsable | Evidencia |
+|---|---|---|---|---|---|
+| G0 | pre-commit sin errores | 0 hooks fallidos | Hard | Autor | E11b; check local |
+| G1 | build, Ruff, import-linter, pruebas, SAST y SCA verdes | 4 checks verdes | Hard | Autor y CI | Checks G1; E13b |
+| G2 | Quality Gate de Sonar en verde | Sonar way aprobado | Hard | CI y revisor | Check G2; E13b |
+| G3 | revisión de un CODEOWNER distinto del autor | 1 aprobación | Hard | Revisor | PR aprobado; E14c |
 
 El autor es responsable de ejecutar G0 y corregir fallos; el revisor valida G1–G3.
 Una excepción requiere un issue de break-glass, responsable y fecha de revisión.
@@ -103,7 +109,10 @@ Se completará en el Lab 5.
 
 La línea base registra número de pruebas de caracterización y unitarias, duración
 media de cada suite, cobertura, violaciones arquitectónicas y resultados de los
-gates. Las cifras se guardan en la bitácora y en las evidencias del laboratorio.
+gates. En Lab 2 se midieron 23 pruebas (18 de caracterización y 5 unitarias), 97 %
+de cobertura local, 2 contratos de import-linter cumplidos, 331 líneas Sonar,
+ratio de deuda 0 %, 0 vulnerabilidades, 0 hotspots y 0 % de duplicación.
+En Lab 5 se añadirán SLI, SLO y la evolución de estas métricas.
 
 ## 13. Riesgos · Lab 2
 

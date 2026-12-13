@@ -45,4 +45,18 @@ layers = [
 name = "Dominio aislado de infraestructura"
 type = "forbidden"
 source_modules = ["citas_api.dominio"]
-forbidden_modules = ["fastapi", "sqlalchemy", "smtplib"]
+forbidden_modules = [
+    "fastapi",
+    "starlette",
+    "pydantic",
+    "sqlalchemy",
+    "psycopg",
+    "smtplib",
+    "httpx",
+]
+
+[[tool.importlinter.contracts]]
+name = "Aplicación solo habla con puertos"
+type = "forbidden"
+source_modules = ["citas_api.aplicacion"]
+forbidden_modules = ["fastapi", "starlette", "sqlalchemy", "psycopg", "smtplib"]
