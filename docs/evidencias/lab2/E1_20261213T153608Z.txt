@@ -1,0 +1,9 @@
+== EVIDENCIA E1 · alumno=E054 · repo=sin-remoto · rama=main · commit=245e606 · hora=2026-12-13T15:36:08Z
+== QUÉ DEMUESTRA: Herramientas disponibles
+== ORDEN: bash -c python3 --version; git --version; gh --version | head -1
+
+Python 3.12.3
+git version 2.43.0
+gh version 2.45.0 (2025-07-18 Ubuntu 2.45.0-1ubuntu0.3)
+
+== CÓDIGO DE SALIDA: 0

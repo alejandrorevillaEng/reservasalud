@@ -1,0 +1,9 @@
+rules:
+  - id: no-sql-fstring
+    languages: [python]
+    message: "Usa parámetros enlazados en SQL; no construyas consultas con f-strings."
+    severity: ERROR
+    pattern: text(f"...")
+    paths:
+      include:
+        - src/

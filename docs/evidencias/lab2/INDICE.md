@@ -1,0 +1,24 @@
+# Índice de evidencias · Lab 2 · E054
+
+Las evidencias se guardan aquí con el identificador de estudiante `E054` y se
+generan mediante `scripts/evidencia.sh`. Cada entrada debe incluir el comando
+ejecutado, su salida y la fecha, sin secretos ni datos reales.
+
+| ID | Qué demuestra | Archivo | Commit | Enlace |
+|---|---|---|---|---|
+| E1 | Herramientas disponibles | [E1_20261213T153608Z.txt](E1_20261213T153608Z.txt) | `245e606` |  |
+| E2 | Repositorio y estado de trabajo | [E2_20261213T153608Z.txt](E2_20261213T153608Z.txt) | `245e606` |  |
+| E3 | Plan de ACS y requisitos de calidad | [E3_20261213T153608Z.txt](E3_20261213T153608Z.txt) | `245e606` |  |
+| E4 | Decisiones arquitectónicas registradas | [E4_20261213T153608Z.txt](E4_20261213T153608Z.txt) | `245e606` |  |
+| E5 | Colección de pruebas de caracterización | [E5_20261213T153609Z.txt](E5_20261213T153609Z.txt) | `245e606` |  |
+| E6 | Pruebas de caracterización en verde | [E6_20261213T153616Z.txt](E6_20261213T153616Z.txt) | `245e606` |  |
+| E7 | Pruebas unitarias en verde | [E7_20261213T153625Z.txt](E7_20261213T153625Z.txt) | `245e606` |  |
+| E8 | Suite completa y cobertura | [E8_20261213T153632Z.txt](E8_20261213T153632Z.txt) | `245e606` |  |
+| E9 | Ruff sin errores | [E9_20261213T153653Z.txt](E9_20261213T153653Z.txt) | `245e606` |  |
+| E10 | Contratos de arquitectura | [E10_20261213T153654Z.txt](E10_20261213T153654Z.txt) | `245e606` |  |
+| E11 | Quality gate local G0 | [E11_20261213T153654Z.txt](E11_20261213T153654Z.txt) | `245e606` |  |
+| E12 | Dependencia vulnerable retirada | [E12_20261213T153700Z.txt](E12_20261213T153700Z.txt) | `245e606` |  |
+| E13 | Verificador del laboratorio | [E13_20261213T153700Z.txt](E13_20261213T153700Z.txt) | `245e606` |  |
+| E14 | Comprobación de espacios y formato Git | [E14_20261213T153702Z.txt](E14_20261213T153702Z.txt) | `245e606` |  |
+| E15 | Declaración de IA y configuración de estudiante | [E15_20261213T153703Z.txt](E15_20261213T153703Z.txt) | `245e606` |  |
+| E13 | Verificador final del laboratorio | [E13_20261213T153725Z.txt](E13_20261213T153725Z.txt) | `245e606` |  |
