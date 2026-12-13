@@ -43,7 +43,9 @@ def test_reservar_cardiologia_calcula_cuarenta_y_cinco_minutos(cliente):
         ({"especialidad": "pediatria"}, "Especialidad desconocida"),
         ({"paciente": ""}, "Faltan datos del paciente"),
         ({"telefono": "123"}, "Teléfono no válido"),
+        ({"telefono": "+34-600111222"}, "Teléfono no válido"),
         ({"inicio": "no-es-una-fecha"}, "Fecha no válida"),
+        ({"inicio": ""}, "Fecha no válida"),
     ],
 )
 def test_reservar_rechaza_datos_fuera_de_la_particion(cambios, detalle, cliente):
@@ -168,3 +170,72 @@ def test_cancelar_cita_inexistente_devuelve_no_encontrada(cliente):
 
     assert respuesta.status_code == 404
     assert respuesta.json()["detail"] == "La cita no existe"
+
+
+def test_cancelar_dos_veces_devuelve_conflicto(cliente):
+    inicio = dia_laborable(dias_vista=3, hora=16)
+    reserva = cliente.post("/citas", json=solicitud(inicio=inicio.isoformat()))
+
+    primera = cliente.delete(f"/citas/{reserva.json()['id']}")
+    segunda = cliente.delete(f"/citas/{reserva.json()['id']}")
+
+    assert primera.status_code == 204
+    assert segunda.status_code == 409
+    assert segunda.json()["detail"] == "La cita ya estaba cancelada"
+
+
+def test_cita_cancelada_libera_el_hueco(cliente):
+    inicio = dia_laborable(dias_vista=3, hora=17)
+    primera = cliente.post("/citas", json=solicitud(inicio=inicio.isoformat()))
+    cliente.delete(f"/citas/{primera.json()['id']}")
+
+    segunda = cliente.post(
+        "/citas",
+        json=solicitud(
+            paciente="Paciente Segundo",
+            telefono="+34600999888",
+            inicio=inicio.isoformat(),
+        ),
+    )
+
+    assert segunda.status_code == 201
+    assert segunda.json()["profesional"] == "Dr. Pablo Santos"
+
+
+def test_paciente_sin_citas_devuelve_lista_vacia(cliente):
+    respuesta = cliente.get("/pacientes/34999999999/citas")
+
+    assert respuesta.status_code == 200
+    assert respuesta.json() == []
+
+
+def test_telefono_con_espacios_se_normaliza_en_el_sms(cliente, buzon_sms):
+    inicio = dia_laborable(hora=18)
+
+    respuesta = cliente.post(
+        "/citas",
+        json=solicitud(telefono="+34 600 111 555", inicio=inicio.isoformat()),
+    )
+
+    assert respuesta.status_code == 201
+    assert buzon_sms.mensajes()[0]["para"] == "34600111555@sms.reservasalud.test"
+
+
+def test_dos_horas_distintas_reutilizan_el_primer_profesional_hoy(cliente):
+    primera = dia_laborable(hora=10)
+    segunda = primera.replace(minute=15)
+
+    r1 = cliente.post("/citas", json=solicitud(inicio=primera.isoformat()))
+    r2 = cliente.post(
+        "/citas",
+        json=solicitud(
+            paciente="Paciente Segundo",
+            telefono="+34600111333",
+            inicio=segunda.isoformat(),
+        ),
+    )
+
+    assert r1.status_code == 201
+    assert r2.status_code == 201
+    assert r1.json()["profesional"] == "Dr. Pablo Santos"
+    assert r2.json()["profesional"] == "Dr. Pablo Santos"
